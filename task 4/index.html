@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devang Sharma — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>Devang<span class="accent">.</span></span>
+    </div>
+    <div class="nav-toggle" id="navToggle">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="nav-github">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="ambient-bg">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="glow-orb orb-4"></div>
+  </div>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+
+      <div class="profile-container">
+        <div class="profile-ring-outer"></div>
+        <div class="profile-ring-inner"></div>
+        <div class="profile-photo-wrap" id="profileWrap">
+          <img src="" alt="Devang Sharma" class="profile-img" id="profileImg" />
+          <div class="profile-placeholder" id="profilePlaceholder">
+            <span class="profile-initials">DS</span>
+          </div>
+          <label class="profile-upload-btn" for="photoUpload" title="Upload photo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="3"/><path d="M20.94 13A8.94 8.94 0 0 1 21 12 9 9 0 1 0 12 21a8.94 8.94 0 0 1-1-.06"/><path d="M18 2l4 4-4 4M22 6H14"/></svg>
+          </label>
+          <input type="file" id="photoUpload" accept="image/*" style="display:none" />
+        </div>
+        <div class="profile-badge">● Available for Internship</div>
+      </div>
+
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          <span class="mono-tag">&lt; Hello World /&gt;</span>
+        </div>
+        <h1 class="hero-name">Devang<br /><span class="name-outline">Sharma</span></h1>
+        <div class="hero-title-wrap">
+          <span class="title-prefix">I am a </span>
+          <span class="typing-text" id="typingText"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-bio">
+          I am a passionate Full Stack Developer with experience in developing
+          complete web applications using modern frontend technologies, Python,
+          Flask, REST APIs, and databases.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          <button class="btn btn-ghost" onclick="downloadResume()">↓ Resume</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="5">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="6">0</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag mono-tag">01 — About</span>
+        <h2 class="section-title glow-text">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="card-glow-top"></div>
+          <div class="about-icon">⚡</div>
+          <h3>Full Stack Dev</h3>
+          <p>I build complete web applications — from pixel-perfect frontends to robust Python/Flask backends with REST APIs and database integration.</p>
+        </div>
+        <div class="about-main glass-card reveal">
+          <div class="card-glow-top cyan"></div>
+          <p class="about-text">
+            I am a passionate <span class="highlight">Full Stack Developer</span> with experience in developing complete web applications using modern frontend technologies, <span class="highlight">Python, Flask, REST APIs</span>, and databases. I enjoy building scalable and user-friendly solutions while continuously learning new technologies and improving my development skills.
+          </p>
+          <p class="about-text">
+            Currently a <span class="highlight">3rd-year B.Tech student</span> at Jaypee University of Engineering and Technology, I combine academic foundations with hands-on project experience to deliver real-world software solutions.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <span class="detail-label">Degree</span>
+              <span class="detail-val">B.Tech — JUET</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Year</span>
+              <span class="detail-val">3rd Year</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Focus</span>
+              <span class="detail-val">Full Stack + ML</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Status</span>
+              <span class="detail-val accent-val">Open to Roles</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="card-glow-top purple"></div>
+          <div class="about-icon">🎓</div>
+          <h3>Always Learning</h3>
+          <p>From ML algorithms to modern web frameworks — I treat every project as an opportunity to level up and add a new tool to my stack.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag mono-tag">02 — Skills</span>
+        <h2 class="section-title glow-text">Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-group glass-card reveal">
+          <div class="card-glow-top"></div>
+          <h3 class="skill-group-title"><span class="skill-icon">🎨</span> Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-meta"><span>HTML5</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>CSS3</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>JavaScript</span><span>82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>Bootstrap</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>React.js</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal">
+          <div class="card-glow-top cyan"></div>
+          <h3 class="skill-group-title"><span class="skill-icon">⚙️</span> Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-meta"><span>Python</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill cyan" data-w="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>Flask</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill cyan" data-w="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>REST APIs</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill cyan" data-w="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>JWT Auth</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill cyan" data-w="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal">
+          <div class="card-glow-top purple"></div>
+          <h3 class="skill-group-title"><span class="skill-icon">🗄️</span> Database</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-meta"><span>MySQL</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill purple" data-w="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>SQLite</span><span>72%</span></div>
+              <div class="skill-bar"><div class="skill-fill purple" data-w="72"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>MongoDB</span><span>60%</span></div>
+              <div class="skill-bar"><div class="skill-fill purple" data-w="60"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group glass-card reveal">
+          <div class="card-glow-top green"></div>
+          <h3 class="skill-group-title"><span class="skill-icon">🛠️</span> Tools</h3>
+          <div class="skill-badges">
+            <span class="badge">Git</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">VS Code</span>
+            <span class="badge">Postman</span>
+            <span class="badge">scikit-learn</span>
+            <span class="badge">Pandas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag mono-tag">03 — Projects</span>
+        <h2 class="section-title glow-text">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top"></div>
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">TMDB API</span>
+            </div>
+          </div>
+          <h3 class="project-title">Movie Explorer — CineExplorer</h3>
+          <p class="project-desc">A multi-feature movie discovery web app with hero spotlight, movie cards, search, favorites, and pagination. Integrated with TMDB API for real-time data with SVG fallback for poster images.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top cyan"></div>
+          <div class="project-top">
+            <span class="project-num">02</span>
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">API</span>
+            </div>
+          </div>
+          <h3 class="project-title">Weather Dashboard</h3>
+          <p class="project-desc">A real-time weather app with location-based search, 5-day forecast, humidity/wind data, and animated weather condition icons. Powered by OpenWeatherMap API.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top purple"></div>
+          <div class="project-top">
+            <span class="project-num">03</span>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">REST API</span><span class="tag">SQLite</span>
+            </div>
+          </div>
+          <h3 class="project-title">Task Manager API</h3>
+          <p class="project-desc">A full-featured RESTful task management backend built with Flask. Includes JWT authentication, CRUD operations, task categories, due dates, and SQLite persistence with Postman-tested endpoints.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top green"></div>
+          <div class="project-top">
+            <span class="project-num">04</span>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span>
+            </div>
+          </div>
+          <h3 class="project-title">Student Score Predictor</h3>
+          <p class="project-desc">ML model using linear regression and decision trees to predict student academic performance based on study hours, attendance, and prior scores. Includes data visualization with Matplotlib.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top"></div>
+          <div class="project-top">
+            <span class="project-num">05</span>
+            <div class="project-tags">
+              <span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Naive Bayes</span>
+            </div>
+          </div>
+          <h3 class="project-title">Spam Email Classifier</h3>
+          <p class="project-desc">NLP-based spam detection system using Multinomial Naive Bayes, TF-IDF vectorization, and NLTK preprocessing. Achieves 96%+ accuracy on standard spam datasets.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="card-glow-top cyan"></div>
+          <div class="project-top">
+            <span class="project-num">06</span>
+            <div class="project-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </div>
+          <h3 class="project-title">This Portfolio</h3>
+          <p class="project-desc">A premium dark-themed Full Stack Developer portfolio featuring particle networks, aurora glow backgrounds, glassmorphism cards, smooth scroll reveals, and a typing animation hero section.</p>
+          <div class="project-links">
+            <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="proj-link">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="statement-section">
+    <div class="container">
+      <p class="statement-text reveal">
+        I DON'T JUST WRITE CODE —<br />
+        <span class="statement-accent">I BUILD EXPERIENCES.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag mono-tag">04 — Contact</span>
+        <h2 class="section-title glow-text">Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-card glass-card reveal">
+          <div class="card-glow-top"></div>
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <a href="mailto:d3vang001@gmail.com" class="contact-link">d3vang001@gmail.com</a>
+        </div>
+
+        <div class="contact-card glass-card reveal">
+          <div class="card-glow-top cyan"></div>
+          <div class="contact-icon">📱</div>
+          <h3>Phone</h3>
+          <a href="tel:+919303747245" class="contact-link">+91 93037 47245</a>
+        </div>
+
+        <div class="contact-card glass-card reveal">
+          <div class="card-glow-top purple"></div>
+          <div class="contact-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/devang-sharma-99852731a/" target="_blank" class="contact-link">devang-sharma ↗</a>
+        </div>
+
+        <div class="contact-card glass-card reveal">
+          <div class="card-glow-top green"></div>
+          <div class="contact-icon">🐙</div>
+          <h3>GitHub</h3>
+          <a href="https://github.com/sharmadevang632-Web-Dev" target="_blank" class="contact-link">sharmadevang632 ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Built by <span class="accent">Devang Sharma</span> — Full Stack Developer</p>
+      <p class="footer-sub mono-tag">© 2025 · All rights reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
